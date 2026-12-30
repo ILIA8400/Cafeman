@@ -1,0 +1,16 @@
+@import url('./base.css');
+body { min-height: 100vh; background: radial-gradient(ellipse at 20% 30%, #e6c49d77, transparent 55%), var(--paper); }
+body > .container { min-height: 100vh; display: grid; place-items: center; padding: 35px 20px; }
+div.form { display: none; }
+form.form { width: min(430px, 100%); }
+.form > .box { padding: 35px; background: #ffffffee; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 20px 65px #70453118; direction: rtl; }
+.form > .box::before { content: 'CafeMan'; display: block; text-align: center; color: var(--coffee); font: bold 36px Georgia, serif; margin: 5px 0 30px; }
+.form input:not([type=hidden]):not([type=checkbox]) { display: block; width: 100%; margin: 16px 0 4px; }
+.gmail button { width: 100%; display: flex; flex-direction: row-reverse; align-items: center; justify-content: center; gap: 8px; color: var(--ink); background: #fff; border: 1px solid var(--line); }
+.line { border-top: 1px solid var(--line); margin: 25px 0; }
+.boutt { margin-top: 20px; text-align: center; }
+.boutt button, .boutt input[type=submit] { width: 100%; color: #fff !important; background: var(--coffee) !important; border: none !important; cursor: pointer; }
+.boutt a { color: var(--coffee); border-bottom: 1px solid var(--line); }
+.dis { margin-top: 15px; font-size: 12px; color: var(--muted); }
+.dis input[type=checkbox] { vertical-align: middle; }
+@media (max-width: 480px) { .form > .box { padding: 24px; } }

@@ -1,0 +1,10 @@
+/* Deliberately scoped to presentation; forms and admin actions are unchanged. */
+body { background: #faf7f2; color: #34291f; font-family: Tahoma, Arial, sans-serif; padding: 30px 16px; }
+body > .container { max-width: 1300px; }
+h1, h2, h3 { margin: 28px 0 18px; }
+.table { background: #fff; box-shadow: 0 6px 24px #34291f08; }
+.table th, .table td { padding: 12px; vertical-align: middle; overflow-wrap: anywhere; }
+.table th { background: #f0e6da; }
+.table form { margin: 0; display: inline-block; }
+.table .btn { margin: 3px; font-size: 13px; }
+@media (max-width: 800px) { .table { display: block; overflow-x: auto; } }

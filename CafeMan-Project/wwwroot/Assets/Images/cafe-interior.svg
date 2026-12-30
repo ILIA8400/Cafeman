@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <title>Original illustrated cafe interior</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e5ceac"/><stop offset="1" stop-color="#b5916c"/></linearGradient>
+    <linearGradient id="window" x2="0" y2="1"><stop stop-color="#849d90"/><stop offset="1" stop-color="#d5dcbb"/></linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h960v600H0z"/>
+  <path fill="#6d4934" d="M0 450h960v150H0z"/>
+  <path stroke="#956e4e" stroke-width="3" d="M0 510h960M0 570h960M200 450 100 600M500 450l20 150M800 450l140 150"/>
+  <rect x="65" y="55" width="400" height="335" rx="100" fill="#674833"/>
+  <path fill="url(#window)" d="M82 372V167a183 95 0 0 1 366 0v205z"/>
+  <path stroke="#674833" stroke-width="14" d="M265 70v315M76 220h378"/>
+  <path stroke="#f6ebd4" stroke-width="5" opacity=".5" d="m110 190 90-90m90 240 120-120"/>
+  <rect x="570" y="93" width="270" height="145" rx="8" fill="#694936"/>
+  <rect x="581" y="104" width="248" height="123" rx="4" fill="#354239"/>
+  <text x="705" y="157" text-anchor="middle" fill="#f6e7cd" font-family="Georgia,serif" font-size="31">CafeMan</text>
+  <path stroke="#e8d2ac" stroke-width="3" d="M620 184h170m-145 17h120"/>
+  <path stroke="#513b2c" stroke-width="5" d="M230 0v90M695 0v40"/>
+  <path fill="#91613a" d="m180 110 22-35h56l22 35zm462-50 24-35h58l24 35z"/>
+  <ellipse cx="230" cy="111" rx="48" ry="9" fill="#ffe8a8"/>
+  <ellipse cx="695" cy="61" rx="48" ry="9" fill="#ffe8a8"/>
+  <path fill="#4a3024" d="M120 470h20v95h-20zm220 0h20v95h-20zm410 0h20v95h-20z"/>
+  <ellipse cx="240" cy="447" rx="150" ry="30" fill="#bc8759"/>
+  <ellipse cx="740" cy="442" rx="118" ry="28" fill="#bc8759"/>
+  <path fill="#f2e2c6" d="M210 410h36v27h-36zm496-6h36v27h-36z"/>
+  <path fill="none" stroke="#f2e2c6" stroke-width="5" d="M246 415c27-5 23 20 0 14m496-19c27-5 23 20 0 14"/>
+  <path stroke="#f9edd7" stroke-width="4" fill="none" opacity=".65" d="M220 399c-18-20 20-22 0-41m494 35c-18-20 20-22 0-41"/>
+  <path fill="#795139" d="M520 381h71l-9 75h-53z"/>
+  <path stroke="#46583e" stroke-width="9" fill="none" d="M555 389V255m0 71-40-40m40 64 43-44"/>
+  <g fill="#5e754f"><ellipse cx="525" cy="285" rx="27" ry="12" transform="rotate(35 525 285)"/><ellipse cx="586" cy="304" rx="30" ry="13" transform="rotate(-32 586 304)"/><ellipse cx="555" cy="262" rx="14" ry="31"/></g>
+</svg>

@@ -1,0 +1,7 @@
+@import url('./styleindex.css');
+.user { position: relative; }
+#acc { display: grid; place-items: center; padding: 5px; background: transparent; color: var(--coffee); }
+.user-box { display: none; position: absolute; top: calc(100% + 12px); right: 0; min-width: 240px; z-index: 10; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); direction: rtl; overflow-wrap: anywhere; }
+.user.is-open .user-box { display: block; }
+.user-box a { display: block; padding-top: 8px; }
+#signout { color: #ac4135; }

@@ -1,0 +1,19 @@
+@import url('./base.css');
+main { width: min(700px, 90%); }
+.slider { position: relative; display: flex; justify-content: space-between; width: 75%; margin: 50px auto; }
+.liner { position: absolute; top: 23px; width: 100%; height: 3px; background: var(--line); z-index: -1; }
+.circle { display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--line); border-radius: 50%; background: var(--paper); color: var(--muted); }
+.circle.is-active, .c1 { color: #fff; background: var(--coffee); border-color: var(--coffee); }
+.slider.is-enhanced .circle:not(.is-active) { color: var(--muted); background: var(--paper); border-color: var(--line); }
+main > form { padding: 32px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); direction: rtl; }
+main > form > div { display: grid; gap: 18px; }
+main > form > div + div { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+main > form.is-enhanced > div { margin: 0; padding: 0; border: 0; }
+main > form input:not([type=hidden]) { width: 100%; }
+.add-image > button:first-child { min-height: 120px; background: var(--paper); color: var(--coffee); border: 2px dashed var(--line); font-size: 35px; }
+.add-image p { text-align: center; color: var(--muted); font-size: 13px; }
+.asset-upload-note { color: var(--muted); font-size: 12px; }
+.image-previews { display: flex; gap: 10px; flex-wrap: wrap; }
+.image-previews img { width: 100px; height: 85px; border-radius: 8px; object-fit: cover; }
+.step-back { background: #efe5da; color: var(--coffee); }
+@media (max-width: 480px) { main > form { padding: 20px; } }
